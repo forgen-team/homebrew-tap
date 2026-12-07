@@ -4,14 +4,14 @@
 cask "chiron" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.4.0"
-  sha256 arm:   "8bb0cba57e5b1cf7117089eeee5cc2ea0a78e3fed578359a6460012e6daef16e",
-         intel: "1ecbbbe91d1e21f026d5ffa8578a3188d8f5d87804c506179c6ec03ec2dfe78e"
+  version "0.4.1"
+  sha256 arm:   "49d4fefa275349977de74e872d8db3624ca03f3c9bcabb1551661c11e7157723",
+         intel: "3b5c6b9b2f28078dc2f199f47ca1550eb4062035b0e566980133dd97160bc97f"
 
-  url "https://github.com/wooo-jin/chiron/releases/download/v#{version}/chiron-v#{version}-darwin-#{arch}.tar.gz"
+  url "https://github.com/forgen-team/chiron/releases/download/v#{version}/chiron-v#{version}-darwin-#{arch}.tar.gz"
   name "chiron"
   desc "Private notebook for a team lead to understand teammates from evidence"
-  homepage "https://github.com/wooo-jin/chiron"
+  homepage "https://github.com/forgen-team/chiron"
 
   binary "chiron"
 
@@ -27,6 +27,6 @@ cask "chiron" do
     Start chiron with `chiron` (or try a made-up team with `chiron --demo`); it opens http://127.0.0.1:4720.
     The AI steps need the Claude Code CLI (`claude`) logged in once. Everything else works without it.
     Read USE-POLICY.md before using it with real teammates:
-      https://github.com/wooo-jin/chiron/blob/v#{version}/USE-POLICY.md
+      https://github.com/forgen-team/chiron/blob/v#{version}/USE-POLICY.md
   EOS
 end
