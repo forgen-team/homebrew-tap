@@ -4,14 +4,14 @@
 cask "atlas" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.5.0"
-  sha256 arm:   "c10f45d9bb38d17ea883470a8a92d1dc4db00f3c42198585e0762d37a742a06f",
-         intel: "fec9127d159246d7356fa6f56e09f05ca7a4a77fd7cf019639ce32406547199e"
+  version "0.5.1"
+  sha256 arm:   "6cdcd652ea832a207fc19450cddd5b9790b9fb8cd59eea9bded962dbadc9ac85",
+         intel: "4cf934c6b530812b67b63ca76c0c63a37d542c108f79452ae26745277c9c8f5c"
 
-  url "https://github.com/wooo-jin/atlas/releases/download/v#{version}/atlas-v#{version}-darwin-#{arch}.tar.gz"
+  url "https://github.com/forgen-team/atlas/releases/download/v#{version}/atlas-v#{version}-darwin-#{arch}.tar.gz"
   name "atlas"
   desc "Evidence-backed map of a codebase's business rules, systems and owners"
-  homepage "https://github.com/wooo-jin/atlas"
+  homepage "https://github.com/forgen-team/atlas"
 
   binary "atlas"
 
