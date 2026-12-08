@@ -5,8 +5,8 @@ cask "chiron" do
   arch arm: "arm64", intel: "amd64"
 
   version "0.4.3"
-  sha256 arm:   "813194e6393703e4b03298baa70620814e04d5eaf4632b654184b6742a1eab77",
-         intel: "264b2280256564fb4cd7736637dbc4ad72c5b3e8dc8802f78cb340efce68b21e"
+  sha256 arm:   "55bcd41ac773902a283b19bc6990d58a2852d2090dde593bc45de8cd6d1308c5",
+         intel: "479949080df67bb7765610600efd930edfd9d00d40c569fbef6c587b1d810520"
 
   url "https://github.com/forgen-team/chiron/releases/download/v#{version}/chiron-v#{version}-darwin-#{arch}.tar.gz"
   name "chiron"
