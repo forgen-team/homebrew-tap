@@ -4,9 +4,9 @@
 cask "atlas" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.5.3"
-  sha256 arm:   "675c1c971c03fcf6ebb619c9f7f7e147d228141bad8abb73cfedbbf730e354d4",
-         intel: "a42da55271f1a8cc97c3f3d4fc4b0665bb440ae8bf75742bcd1e6a19b7eaf07e"
+  version "0.5.4"
+  sha256 arm:   "e8a939661523e2ab8172698b6a920410c29e6e83c80cda2d541de34a3cc1d9ff",
+         intel: "c71cde4b2a260d69b1b89035047e7af827ad5d96881bce96175b860dc5092e7f"
 
   url "https://github.com/forgen-team/atlas/releases/download/v#{version}/atlas-v#{version}-darwin-#{arch}.tar.gz"
   name "atlas"
